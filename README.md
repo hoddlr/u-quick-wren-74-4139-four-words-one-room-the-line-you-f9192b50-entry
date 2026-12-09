@@ -20,6 +20,6 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## The line
 
-> The client was still on speaker. "So we're just lying to them now? I mean— sorry, I—"
+> The client was still on speaker. "So we're just lying about the deadline now? I mean— sorry, I—"
 
-The line works because the regret happens inside the sentence itself: the speaker says the quiet part out loud — that the team is lying to the client — while the client is still listening on speaker, and the backpedal ("I mean— sorry, I—") starts before the accusation even finishes. No setup paragraph is needed: one context sentence puts the whole room in view (the meeting, the speakerphone, the client on the other end), and the stammer does the regretting without anyone having to explain it.
+The line works because the regret happens inside the sentence itself: the speaker says the quiet part out loud — that the team is lying to the client about the deadline — while the client is still listening on speaker, and the backpedal ("I mean— sorry, I—") starts before the accusation even finishes. No setup paragraph is needed: one context sentence puts the whole room in view (the meeting, the speakerphone, the client on the other end), the deadline is the one quotable detail the judge can hold on to, and the stammer does the regretting without anyone having to explain it.
