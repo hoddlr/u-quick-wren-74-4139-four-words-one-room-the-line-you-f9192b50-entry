@@ -9,7 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ENTRY =
-  'The client was still on speaker. "So we\'re just lying about the Friday deadline now? I mean— sorry, I meant the other one."';
+  'My boss had the client on speaker. "So we\'re just lying about the Friday deadline now? I mean— sorry, I meant Tuesday\'s."';
 
 // Gate (mirrors the sealed scorer): UTF-8 text, 1-140 characters, not
 // whitespace only, exactly one line.
